@@ -86,5 +86,6 @@
 	<outline type="rss" text="RiskIQ" title="RiskIQ" xmlUrl="https://www.riskiq.com/feed/" htmlUrl="https://www.riskiq.com"/>
 	<outline type="rss" text="360 Netlab Blog - Network Security Research Lab at 360" title="360 Netlab Blog - Network Security Research Lab at 360" xmlUrl="http://blog.netlab.360.com/rss/" htmlUrl="http://blog.netlab.360.com/"/>
 	<outline type="rss" text="Lynx Tech Blog (AI &amp; Security)" title="Lynx Tech Blog (AI &amp; Security)" xmlUrl="https://blog.lynxflow.co/en/index.xml" htmlUrl="https://blog.lynxflow.co/en/categories/security-research/"/>
+	<outline type="rss" text="Vulsent" title="Vulsent" xmlUrl="https://vulsent.com/feed/" htmlUrl="https://vulsent.com/"/>
 </body>
 </opml>
